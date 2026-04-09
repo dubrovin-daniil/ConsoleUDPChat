@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="ConsoleUDPChat/ConsoleUDPChat.csproj" />
+  <Project Path="WinFormUDPChat/WinFormUDPChat.csproj" Id="db2bb3a8-d02f-419f-a90f-7267a870f5a0" />
 </Solution>
