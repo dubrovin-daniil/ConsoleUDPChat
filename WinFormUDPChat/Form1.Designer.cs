@@ -30,7 +30,6 @@
         {
             txtUsername = new TextBox();
             rtbChat = new RichTextBox();
-            button1 = new Button();
             label1 = new Label();
             rbBlue = new RadioButton();
             txtMsg = new TextBox();
@@ -44,38 +43,32 @@
             txtRemPort = new TextBox();
             label4 = new Label();
             txtLocPort = new TextBox();
+            btnConnect = new Button();
+            lbChats = new ListBox();
+            btnEnterLP = new Button();
             groupBox1.SuspendLayout();
             SuspendLayout();
             // 
             // txtUsername
             // 
-            txtUsername.Location = new Point(374, 253);
+            txtUsername.Location = new Point(465, 253);
             txtUsername.Name = "txtUsername";
             txtUsername.Size = new Size(245, 23);
             txtUsername.TabIndex = 0;
             // 
             // rtbChat
             // 
-            rtbChat.Location = new Point(12, 12);
+            rtbChat.Location = new Point(103, 12);
             rtbChat.Name = "rtbChat";
             rtbChat.ReadOnly = true;
-            rtbChat.Size = new Size(274, 388);
+            rtbChat.Size = new Size(274, 395);
             rtbChat.TabIndex = 1;
             rtbChat.Text = "";
-            // 
-            // button1
-            // 
-            button1.Location = new Point(667, 238);
-            button1.Name = "button1";
-            button1.Size = new Size(8, 8);
-            button1.TabIndex = 2;
-            button1.Text = "button1";
-            button1.UseVisualStyleBackColor = true;
             // 
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(305, 256);
+            label1.Location = new Point(396, 256);
             label1.Name = "label1";
             label1.Size = new Size(63, 15);
             label1.TabIndex = 3;
@@ -97,7 +90,7 @@
             // txtMsg
             // 
             txtMsg.BackColor = Color.FromArgb(224, 224, 224);
-            txtMsg.Location = new Point(12, 406);
+            txtMsg.Location = new Point(103, 413);
             txtMsg.Name = "txtMsg";
             txtMsg.PlaceholderText = "Message";
             txtMsg.Size = new Size(274, 23);
@@ -132,7 +125,7 @@
             groupBox1.Controls.Add(rbYellow);
             groupBox1.Controls.Add(rbBlue);
             groupBox1.Controls.Add(rbRed);
-            groupBox1.Location = new Point(305, 282);
+            groupBox1.Location = new Point(396, 282);
             groupBox1.Name = "groupBox1";
             groupBox1.Size = new Size(116, 100);
             groupBox1.TabIndex = 8;
@@ -142,7 +135,7 @@
             // btnSend
             // 
             btnSend.BackColor = Color.FromArgb(255, 255, 192);
-            btnSend.Location = new Point(306, 389);
+            btnSend.Location = new Point(394, 387);
             btnSend.Name = "btnSend";
             btnSend.Size = new Size(313, 49);
             btnSend.TabIndex = 9;
@@ -152,7 +145,7 @@
             // 
             // txtIP
             // 
-            txtIP.Location = new Point(305, 27);
+            txtIP.Location = new Point(433, 107);
             txtIP.Name = "txtIP";
             txtIP.Size = new Size(240, 23);
             txtIP.TabIndex = 10;
@@ -160,7 +153,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(306, 9);
+            label2.Location = new Point(434, 89);
             label2.Name = "label2";
             label2.Size = new Size(64, 15);
             label2.TabIndex = 11;
@@ -169,7 +162,7 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.Location = new Point(387, 59);
+            label3.Location = new Point(515, 138);
             label3.Name = "label3";
             label3.Size = new Size(76, 15);
             label3.TabIndex = 13;
@@ -177,7 +170,7 @@
             // 
             // txtRemPort
             // 
-            txtRemPort.Location = new Point(469, 56);
+            txtRemPort.Location = new Point(597, 135);
             txtRemPort.Name = "txtRemPort";
             txtRemPort.Size = new Size(76, 23);
             txtRemPort.TabIndex = 12;
@@ -185,7 +178,7 @@
             // label4
             // 
             label4.AutoSize = true;
-            label4.Location = new Point(400, 85);
+            label4.Location = new Point(565, 6);
             label4.Name = "label4";
             label4.Size = new Size(63, 15);
             label4.TabIndex = 15;
@@ -193,16 +186,52 @@
             // 
             // txtLocPort
             // 
-            txtLocPort.Location = new Point(469, 85);
+            txtLocPort.Location = new Point(634, 3);
             txtLocPort.Name = "txtLocPort";
+            txtLocPort.PlaceholderText = "Local port";
             txtLocPort.Size = new Size(76, 23);
             txtLocPort.TabIndex = 16;
+            // 
+            // btnConnect
+            // 
+            btnConnect.BackColor = Color.FromArgb(128, 255, 128);
+            btnConnect.Location = new Point(422, 164);
+            btnConnect.Name = "btnConnect";
+            btnConnect.Size = new Size(265, 36);
+            btnConnect.TabIndex = 17;
+            btnConnect.Text = "Connect";
+            btnConnect.UseVisualStyleBackColor = false;
+            btnConnect.Click += btnConnect_Click;
+            // 
+            // lbChats
+            // 
+            lbChats.BackColor = Color.Silver;
+            lbChats.FormattingEnabled = true;
+            lbChats.Location = new Point(12, 12);
+            lbChats.Name = "lbChats";
+            lbChats.Size = new Size(85, 424);
+            lbChats.TabIndex = 18;
+            lbChats.SelectedIndexChanged += lbChats_SelectedIndexChanged;
+            // 
+            // btnEnterLP
+            // 
+            btnEnterLP.BackColor = Color.FromArgb(192, 255, 192);
+            btnEnterLP.Location = new Point(634, 28);
+            btnEnterLP.Name = "btnEnterLP";
+            btnEnterLP.Size = new Size(75, 23);
+            btnEnterLP.TabIndex = 19;
+            btnEnterLP.Text = "Enter";
+            btnEnterLP.UseVisualStyleBackColor = false;
+            btnEnterLP.Click += btnEnterLP_Click;
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(631, 450);
+            ClientSize = new Size(719, 450);
+            Controls.Add(btnEnterLP);
+            Controls.Add(lbChats);
+            Controls.Add(btnConnect);
             Controls.Add(txtLocPort);
             Controls.Add(label4);
             Controls.Add(label3);
@@ -213,7 +242,6 @@
             Controls.Add(groupBox1);
             Controls.Add(txtMsg);
             Controls.Add(label1);
-            Controls.Add(button1);
             Controls.Add(rtbChat);
             Controls.Add(txtUsername);
             Name = "Form1";
@@ -228,7 +256,6 @@
 
         private TextBox txtUsername;
         private RichTextBox rtbChat;
-        private Button button1;
         private Label label1;
         private RadioButton rbBlue;
         private TextBox txtMsg;
@@ -242,5 +269,8 @@
         private TextBox txtRemPort;
         private Label label4;
         private TextBox txtLocPort;
+        private Button btnConnect;
+        private ListBox lbChats;
+        private Button btnEnterLP;
     }
 }
