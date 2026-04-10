@@ -6,7 +6,7 @@ namespace WinFormUDPChat
 {
     public partial class Form1 : Form
     {
-        UdpClient _client = null!;
+        UdpClient _client = null!; 
         int _remotePort;
         IPAddress _remoteIp = null!;
         int _localPort;
