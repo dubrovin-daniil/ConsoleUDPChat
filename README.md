@@ -35,3 +35,9 @@ Enter the **Remote IP Address** and the **Remote Port** (the port your friend is
 * Select your preferred **Message Color**.
 * Type your message and hit **Send**.
 * Switch between different active chats using the listbox on the left.
+
+---
+
+## 🏞 Screenshots
+<img width="709" height="476" alt="Client1" src="https://github.com/user-attachments/assets/9829484b-064a-47b3-999a-152d616e4fee" />
+<img width="713" height="474" alt="Client2" src="https://github.com/user-attachments/assets/437a7ac2-fabf-4ee1-a922-f382ce8f53c5" />
